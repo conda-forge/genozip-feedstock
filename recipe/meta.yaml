@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/divonlan/genozip/archive/genozip-{{ version }}.tar.gz
-  sha256: a5ea6e9988f442cadad20b3e4b7382d0e32df203f95f98389a44c261caa15044
+  sha256: 78ff61fe936b75ebb6732c66b9bd8ba7d3499c47eedda6a12763e2d3040d70c5
  
 build:
   # Selector (e.g [win]) list: https://docs.conda.io/projects/conda-build/en/latest/resources/define-metadata.html#preprocessing-selectors
