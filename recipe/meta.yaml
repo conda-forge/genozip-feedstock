@@ -1,4 +1,4 @@
-{% set version = "15.0.101" %}
+{% set version = "15.0.102" %}
 
 {% set posix = 'm2-' if win else '' %}
 {% set native = 'm2w64-' if win else '' %}
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/divonlan/genozip/archive/genozip-{{ version }}.tar.gz
-  sha256: 78ff61fe936b75ebb6732c66b9bd8ba7d3499c47eedda6a12763e2d3040d70c5
+  sha256: 9c141dfc635d3b07064cfe5c39778131f1eebb490799b6336b32ff58dfb253a2
  
 build:
   # Selector (e.g [win]) list: https://docs.conda.io/projects/conda-build/en/latest/resources/define-metadata.html#preprocessing-selectors
